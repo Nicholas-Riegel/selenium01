@@ -9,9 +9,8 @@ public class BasePage {
     // static: this field belongs to the class, not any instance. All page classes share one browser session.
     public static WebDriver driver;
 
+    // BasePage.driver (not this.driver) because static fields belong to the class, not an instance.
     public void setDriver(WebDriver driver){
-        
-        // BasePage.driver (not this.driver) because static fields belong to the class, not an instance.
         BasePage.driver = driver;
     }
 
@@ -19,7 +18,6 @@ public class BasePage {
     // 'locator' will be something like 'By.name("Jones")'
     // 'By.name("Jones")'' returns an object (subclass) of the 'By' type
     protected WebElement find(By locator){
-
         return driver.findElement(locator);
     }
 

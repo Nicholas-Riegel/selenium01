@@ -18,8 +18,20 @@ public class LoginPage extends BasePage {
     }
 
     // transition method
-    public void clickLoginButton(){
+    public ProductsPage clickLoginButton(){
         click(loginButton);
+        return new ProductsPage();
+    }
+
+    // convenience method
+    public ProductsPage logIntoApplication(String username, String password){
+        setUsername(username);
+        setPassword(password);
+        return clickLoginButton();
+    }
+
+    public String getErrorMessage(){
+        return find(errorMessage).getText();
     }
 
 }

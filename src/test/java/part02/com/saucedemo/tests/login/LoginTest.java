@@ -5,7 +5,7 @@ import org.testng.annotations.Test;
 
 import part02.com.saucedemo.base.BaseTest;
 
-public class LoginTests extends BaseTest {
+public class LoginTest extends BaseTest {
 
     @Test
     public void testLoginErrorMessage(){

@@ -17,11 +17,14 @@ public class BaseTest {
 
     @BeforeClass
     public void setUp(){
+        
         driver = new ChromeDriver();
         driver.manage().window().maximize();
         driver.get(url);
+        
         basePage = new BasePage();
         basePage.setDriver(driver);
+        
         loginPage = new LoginPage();
     }
 
